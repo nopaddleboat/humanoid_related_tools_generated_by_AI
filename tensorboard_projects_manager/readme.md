@@ -3,7 +3,7 @@ I have several policy-training projects, each requiring tensorboard --logdir . a
 
 ## Installation
 ```bash
-pip install Flash
+pip install Flask
 ```
 
 ## Running in an environment with tensorboard installed.
